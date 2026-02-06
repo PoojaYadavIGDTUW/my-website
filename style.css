@@ -1,0 +1,91 @@
+body {
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.card {
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  text-align: center;
+  width: 360px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+  z-index: 2;
+}
+
+h1 {
+  color: #ff4b7d;
+}
+
+.photos img {
+  width: 150px;
+  height: 150px;
+  border-radius: 20px;
+  margin: 8px;
+  object-fit: cover;
+}
+
+/* 💌 SLIDER */
+.slider {
+  position: relative;
+  margin-top: 20px;
+  height: 70px;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ff4b7d;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  background: #ff4b7d;
+  color: white;
+  border-radius: 25px;
+  font-size: 16px;
+}
+
+#surprise {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #ff2f68;
+}
+
+/* 💖 HEARTS */
+.hearts span {
+  position: absolute;
+  animation: floatUp 8s linear infinite;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(100vh); opacity: 1; }
+  to { transform: translateY(-10vh); opacity: 0; }
+}
+.music-btn {
+  margin-top: 10px;
+  background: transparent;
+  border: 2px solid #ff4b7d;
+  color: #ff4b7d;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 14px;
+}
